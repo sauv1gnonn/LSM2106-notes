@@ -1,0 +1,384 @@
+{
+  "main": {
+    "id": "088fde1fb7e3dfe3",
+    "type": "split",
+    "children": [
+      {
+        "id": "611cf77f480456a7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "858c264cdbde4cfc",
+            "type": "leaf",
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "important/general.base",
+                "viewName": "Table"
+              },
+              "icon": "lucide-table",
+              "title": "general"
+            }
+          },
+          {
+            "id": "fc433cd14085fa68",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "58a17b68ac36f79f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ideas.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ideas"
+            }
+          },
+          {
+            "id": "f677cad54f14306d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "biochemistry/-bc- blood glucose homeostasis.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "-bc- blood glucose homeostasis"
+            }
+          },
+          {
+            "id": "ca50678263101fb5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "biochemistry/-bc- carbohydrate derivatives.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "-bc- carbohydrate derivatives"
+            }
+          },
+          {
+            "id": "8ae73d8cdecd0e79",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "biochemistry/-bc- carbohydrate metabolism.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "-bc- carbohydrate metabolism"
+            }
+          },
+          {
+            "id": "bb5a6dc3da99be30",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "biochemistry/-bc- lipids.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "-bc- lipids"
+            }
+          },
+          {
+            "id": "34995f14ea1b42f5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "evolution/-evo- convergent evolution.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "-evo- convergent evolution"
+            }
+          }
+        ],
+        "currentTab": 6
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7e3e9108fd94188a",
+    "type": "split",
+    "children": [
+      {
+        "id": "fd6613210be9fcff",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fa8eebb749f474e4",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "d187fe7c7f51cce8",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "lists",
+                "matchingCase": false,
+                "explainSearch": true,
+                "collapseAll": false,
+                "extraContext": true,
+                "sortOrder": "byModifiedTime"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "7325afa9f880c4d6",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          },
+          {
+            "id": "2473bf6ff7b78a4f",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          },
+          {
+            "id": "4cf2d04d2327ba1c",
+            "type": "leaf",
+            "state": {
+              "type": "recent-files",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "recent-files"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 299.2421875
+  },
+  "right": {
+    "id": "b26648157a113f87",
+    "type": "split",
+    "children": [
+      {
+        "id": "cc9f6691a71ed859",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "67a7d1d1674b8896",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "biochemistry/-biochem- enzymes.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": true,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "b1d09a738d8efecf",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "biochemistry/-biochem- enzymes.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "b46e0961d7ad660c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "ca43a0368e5efb45",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "f3a7f42005375baf",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "biochemistry/-bc- lipids.md",
+                "followCursor": true,
+                "showSearch": true,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "0ce0ee046c931987",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {
+                "file": "biochemistry/-biochem-.md"
+              },
+              "icon": "lucide-info",
+              "title": "File properties"
+            }
+          },
+          {
+            "id": "cb8b2b991bc1d8e2",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "git-view"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 488.1875
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "omnisearch:Omnisearch": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "pdf-plus:PDF++: Toggle auto-copy": false,
+      "pdf-plus:PDF++: Toggle auto-focus": false,
+      "pdf-plus:PDF++: Toggle auto-paste": false,
+      "workspaces:Manage workspace layouts": false,
+      "webpage-html-export:Export as HTML": false
+    }
+  },
+  "active": "bb5a6dc3da99be30",
+  "lastOpenFiles": [
+    "biochemistry/-bc- carbohydrate metabolism.md",
+    "biochemistry/-bc- carbohydrate derivatives.md",
+    "biochemistry/-bc- blood glucose homeostasis.md",
+    "evolution/-evo- convergent evolution.md",
+    "ideas.md",
+    "biochemistry/-bc- acids and bases.md",
+    "biochemistry/-bc- chemical interactions in biochemistry.md",
+    "biochemistry/-bc- enzymes.md",
+    "biochemistry/-bc- metabolic processes.md",
+    "biochemistry/-bc- amino acids.md",
+    "biochemistry/-bc- proteins.md",
+    "biochemistry/-bc- cellular oxygenation.md",
+    "biochemistry/-bc- lipids.md",
+    "biochemistry/-bc- nucleic acids.md",
+    "SEP writing tips.md",
+    "resources/LSM2107/LSM2107 Review 2.pdf",
+    "resources/LSM2107/LSM2107 Review 1.pdf",
+    "resources/LSM2107/LSM2107 R03 - Latimer 2005- Perils of being Bipedal.pdf",
+    "resources/LSM2107/LSM2107 R02 - Dolgin 2015- Nature_Myopia Boom.pdf",
+    "resources/LSM2107/LSM2107 R01 - Ricardo & Szostak 2009-Life On Earth_scientificamerican0909-54.pdf",
+    "resources/LSM2107/LSM2107 L23 - How Does Evolution Affect Our Lives.pdf",
+    "resources/LSM2107/LSM2107 L22 - Human Evolution.pdf",
+    "resources/LSM2107/LSM2107 L21 - Sociality and Altruism.pdf",
+    "resources/LSM2107/LSM2107 L20 - Coevolution.pdf",
+    "resources/LSM2107/LSM2107 L19 - Convergent Evolution.pdf",
+    "resources/LSM2107/Amino Acid Codon Chart.png",
+    "resources/CS1010S/CS1010S D01 - List Methods.png",
+    "overseas UROPS.md",
+    "evolution/-evo- evo-devo.md",
+    "evolution/-evo- social evolution.md",
+    "evolution/-evo- non-random mating.md",
+    "templates/-template- concept notes.md",
+    "python/-py- functions.md",
+    "projects/-pr- project workflows & publishing.md",
+    "templates/-template- projects.md",
+    "python/-py- syntax & conventions.md",
+    "evolution/-evo- species and systematics.md",
+    "evolution/-evo- natural selection.md",
+    "images/pasted images/-evo- population genetics 01-12-2026-16-55-03.png",
+    "images/pasted images/-biochem- acids and bases 17-08-2026-16-28-06.png",
+    "images/pasted images/-bc- acids and bases 01-12-2026-16-38-41.png",
+    "hsi midterms 08-10-2026-01-01-24.png",
+    "images/pasted images/-evo- quantitative genetics 29-11-2026-23-15-32.png",
+    "images/pasted images/-evo- quantitative genetics 29-11-2026-23-16-30.png",
+    "resources/LSM2107/phylogenetic tree.jpeg",
+    "images/pasted images/-evo- human evolution 16-11-2026-12-37-01.png",
+    "some.canvas",
+    "lysogenic pathway.canvas",
+    "classification of micobes.canvas",
+    "lytic pathway.canvas",
+    "Untitled 1.canvas"
+  ]
+}

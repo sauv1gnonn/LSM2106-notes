@@ -1,0 +1,25 @@
+{
+  "textFontFamily": "Hiragino Sans,Microsoft Sans Serif,serif,Arial,Courier,Apple Symbols,Inter",
+  "interfaceFontFamily": "Hiragino Sans,Andale Mono,Rockwell,Source Code Pro,Ayuthaya,American Typewriter,Arial",
+  "baseFontSize": 13,
+  "translucency": true,
+  "theme": "system",
+  "accentColor": "#6fa5eb",
+  "showRibbon": true,
+  "showViewHeader": true,
+  "cssTheme": "Minimal",
+  "baseFontSizeAction": false,
+  "enabledCssSnippets": [
+    "math",
+    "images",
+    "image-brightness",
+    "math-fontsize",
+    "kanban",
+    "image-centre",
+    "images-excalidraw-centre",
+    "pdf-callouts",
+    "calibri",
+    "selection",
+    "lists"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "module": "multitext",
+    "lecture": "multitext",
+    "links": "multitext",
+    "resources": "multitext",
+    "status": "checkbox",
+    "date": "date",
+    "last reviewed": "date"
+  }
+}

@@ -1,0 +1,1 @@
+.nav-folder:has(> .nav-folder-title) { border-left: 3px solid rgba(160,160,160,0.35); border-radius: 4px; background-color: rgba(160,160,160,0.04); margin-bottom: 3px; } .nav-folder-title-content { -webkit-text-stroke: 0.4px #ffffff; color: #ffffff; }

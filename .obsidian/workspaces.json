@@ -1,0 +1,566 @@
+{
+  "workspaces": {
+    "statistics": {
+      "main": {
+        "id": "088fde1fb7e3dfe3",
+        "type": "split",
+        "children": [
+          {
+            "id": "b72ea9e7eea47277",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "93192653fd85ecb5",
+                "type": "leaf",
+                "state": {
+                  "type": "pdf",
+                  "state": {
+                    "file": "resources/-st- Introduction to Statistical Learning (book).pdf",
+                    "page": 140,
+                    "left": 67,
+                    "top": 692,
+                    "zoom": 1.1441965012515376
+                  },
+                  "icon": "lucide-file-text",
+                  "title": "-st- Introduction to Statistical Learning (book)"
+                }
+              }
+            ]
+          },
+          {
+            "id": "611cf77f480456a7",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "59d4ba4a25a830dc",
+                "type": "leaf",
+                "state": {
+                  "type": "bases",
+                  "state": {
+                    "file": "important/general.base",
+                    "viewName": "Table"
+                  },
+                  "icon": "lucide-table",
+                  "title": "general"
+                }
+              },
+              {
+                "id": "cb376a24be1f2378",
+                "type": "leaf",
+                "state": {
+                  "type": "graph",
+                  "state": {},
+                  "icon": "lucide-git-fork",
+                  "title": "Graph view"
+                }
+              },
+              {
+                "id": "ddcc53de0ee67a9e",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "statistics/-st- regression models.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "-st- regression models"
+                }
+              },
+              {
+                "id": "461c904a6e7406dd",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "machine learning/-ml- introduction to ML.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "-ml- introduction to ML"
+                }
+              },
+              {
+                "id": "d22310e269fff960",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "machine learning/-ml- linear regression.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "-ml- linear regression"
+                }
+              }
+            ],
+            "currentTab": 2
+          }
+        ],
+        "direction": "vertical"
+      },
+      "left": {
+        "id": "7e3e9108fd94188a",
+        "type": "split",
+        "children": [
+          {
+            "id": "fd6613210be9fcff",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "fa8eebb749f474e4",
+                "type": "leaf",
+                "state": {
+                  "type": "file-explorer",
+                  "state": {
+                    "sortOrder": "alphabetical",
+                    "autoReveal": false,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-folder-closed",
+                  "title": "Files"
+                }
+              },
+              {
+                "id": "d187fe7c7f51cce8",
+                "type": "leaf",
+                "state": {
+                  "type": "search",
+                  "state": {
+                    "query": "",
+                    "matchingCase": false,
+                    "explainSearch": true,
+                    "collapseAll": false,
+                    "extraContext": true,
+                    "sortOrder": "byModifiedTime"
+                  },
+                  "icon": "lucide-search",
+                  "title": "Search"
+                }
+              },
+              {
+                "id": "7325afa9f880c4d6",
+                "type": "leaf",
+                "state": {
+                  "type": "bookmarks",
+                  "state": {},
+                  "icon": "lucide-bookmark",
+                  "title": "Bookmarks"
+                }
+              },
+              {
+                "id": "2473bf6ff7b78a4f",
+                "type": "leaf",
+                "state": {
+                  "type": "empty",
+                  "state": {},
+                  "icon": "lucide-file",
+                  "title": "New tab"
+                }
+              },
+              {
+                "id": "4cf2d04d2327ba1c",
+                "type": "leaf",
+                "state": {
+                  "type": "recent-files",
+                  "state": {},
+                  "icon": "lucide-ghost",
+                  "title": "recent-files"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 362.5,
+        "collapsed": true
+      },
+      "right": {
+        "id": "b26648157a113f87",
+        "type": "split",
+        "children": [
+          {
+            "id": "cc9f6691a71ed859",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "67a7d1d1674b8896",
+                "type": "leaf",
+                "state": {
+                  "type": "backlink",
+                  "state": {
+                    "file": "molecular biology/-mb- epigenetics.md",
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical",
+                    "showSearch": true,
+                    "searchQuery": "",
+                    "backlinkCollapsed": false,
+                    "unlinkedCollapsed": false
+                  },
+                  "icon": "links-coming-in",
+                  "title": "Backlinks"
+                }
+              },
+              {
+                "id": "b1d09a738d8efecf",
+                "type": "leaf",
+                "state": {
+                  "type": "outgoing-link",
+                  "state": {
+                    "file": "molecular biology/-mb- epigenetics.md",
+                    "linksCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-going-out",
+                  "title": "Outgoing links"
+                }
+              },
+              {
+                "id": "b46e0961d7ad660c",
+                "type": "leaf",
+                "state": {
+                  "type": "tag",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "useHierarchy": true,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-tags",
+                  "title": "Tags"
+                }
+              },
+              {
+                "id": "ca43a0368e5efb45",
+                "type": "leaf",
+                "state": {
+                  "type": "all-properties",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-archive",
+                  "title": "All properties"
+                }
+              },
+              {
+                "id": "f3a7f42005375baf",
+                "type": "leaf",
+                "state": {
+                  "type": "outline",
+                  "state": {
+                    "file": "resources/-st- Introduction to Statistical Learning (book).pdf",
+                    "followCursor": true,
+                    "showSearch": true,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-list",
+                  "title": "Outline"
+                }
+              },
+              {
+                "id": "0ce0ee046c931987",
+                "type": "leaf",
+                "state": {
+                  "type": "file-properties",
+                  "state": {
+                    "file": "molecular biology/-mb- epigenetics.md"
+                  },
+                  "icon": "lucide-info",
+                  "title": "File properties"
+                }
+              },
+              {
+                "id": "cb8b2b991bc1d8e2",
+                "type": "leaf",
+                "state": {
+                  "type": "git-view",
+                  "state": {},
+                  "icon": "lucide-ghost",
+                  "title": "git-view"
+                }
+              }
+            ],
+            "currentTab": 4
+          }
+        ],
+        "direction": "horizontal",
+        "width": 307.37109375,
+        "collapsed": true
+      },
+      "left-ribbon": {
+        "hiddenItems": {
+          "switcher:Open quick switcher": false,
+          "graph:Open graph view": false,
+          "canvas:Create new canvas": false,
+          "templates:Insert template": false,
+          "command-palette:Open command palette": false,
+          "bases:Create new base": false,
+          "omnisearch:Omnisearch": false,
+          "obsidian-excalidraw-plugin:New drawing": false,
+          "pdf-plus:PDF++: Toggle auto-copy": false,
+          "pdf-plus:PDF++: Toggle auto-focus": false,
+          "pdf-plus:PDF++: Toggle auto-paste": false,
+          "workspaces:Manage workspace layouts": false
+        }
+      },
+      "active": "93192653fd85ecb5",
+      "mtime": "2026-10-16T14:42:28+08:00"
+    },
+    "blank": {
+      "main": {
+        "id": "088fde1fb7e3dfe3",
+        "type": "split",
+        "children": [
+          {
+            "id": "611cf77f480456a7",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "858c264cdbde4cfc",
+                "type": "leaf",
+                "state": {
+                  "type": "bases",
+                  "state": {
+                    "file": "important/general.base",
+                    "viewName": "Table"
+                  },
+                  "icon": "lucide-table",
+                  "title": "general"
+                }
+              },
+              {
+                "id": "fc433cd14085fa68",
+                "type": "leaf",
+                "state": {
+                  "type": "graph",
+                  "state": {},
+                  "icon": "lucide-git-fork",
+                  "title": "Graph view"
+                }
+              }
+            ],
+            "currentTab": 1
+          }
+        ],
+        "direction": "vertical"
+      },
+      "left": {
+        "id": "7e3e9108fd94188a",
+        "type": "split",
+        "children": [
+          {
+            "id": "fd6613210be9fcff",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "fa8eebb749f474e4",
+                "type": "leaf",
+                "state": {
+                  "type": "file-explorer",
+                  "state": {
+                    "sortOrder": "alphabetical",
+                    "autoReveal": false,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-folder-closed",
+                  "title": "Files"
+                }
+              },
+              {
+                "id": "d187fe7c7f51cce8",
+                "type": "leaf",
+                "state": {
+                  "type": "search",
+                  "state": {
+                    "query": "lists",
+                    "matchingCase": false,
+                    "explainSearch": true,
+                    "collapseAll": false,
+                    "extraContext": true,
+                    "sortOrder": "byModifiedTime"
+                  },
+                  "icon": "lucide-search",
+                  "title": "Search"
+                }
+              },
+              {
+                "id": "7325afa9f880c4d6",
+                "type": "leaf",
+                "state": {
+                  "type": "bookmarks",
+                  "state": {},
+                  "icon": "lucide-bookmark",
+                  "title": "Bookmarks"
+                }
+              },
+              {
+                "id": "2473bf6ff7b78a4f",
+                "type": "leaf",
+                "state": {
+                  "type": "empty",
+                  "state": {},
+                  "icon": "lucide-file",
+                  "title": "New tab"
+                }
+              },
+              {
+                "id": "4cf2d04d2327ba1c",
+                "type": "leaf",
+                "state": {
+                  "type": "recent-files",
+                  "state": {},
+                  "icon": "lucide-ghost",
+                  "title": "recent-files"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 299.2421875
+      },
+      "right": {
+        "id": "b26648157a113f87",
+        "type": "split",
+        "children": [
+          {
+            "id": "cc9f6691a71ed859",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "67a7d1d1674b8896",
+                "type": "leaf",
+                "state": {
+                  "type": "backlink",
+                  "state": {
+                    "file": "biochemistry/-biochem- enzymes.md",
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical",
+                    "showSearch": true,
+                    "searchQuery": "",
+                    "backlinkCollapsed": false,
+                    "unlinkedCollapsed": false
+                  },
+                  "icon": "links-coming-in",
+                  "title": "Backlinks"
+                }
+              },
+              {
+                "id": "b1d09a738d8efecf",
+                "type": "leaf",
+                "state": {
+                  "type": "outgoing-link",
+                  "state": {
+                    "file": "biochemistry/-biochem- enzymes.md",
+                    "linksCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-going-out",
+                  "title": "Outgoing links"
+                }
+              },
+              {
+                "id": "b46e0961d7ad660c",
+                "type": "leaf",
+                "state": {
+                  "type": "tag",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "useHierarchy": true,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-tags",
+                  "title": "Tags"
+                }
+              },
+              {
+                "id": "ca43a0368e5efb45",
+                "type": "leaf",
+                "state": {
+                  "type": "all-properties",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-archive",
+                  "title": "All properties"
+                }
+              },
+              {
+                "id": "f3a7f42005375baf",
+                "type": "leaf",
+                "state": {
+                  "type": "outline",
+                  "state": {
+                    "followCursor": true,
+                    "showSearch": true,
+                    "searchQuery": "",
+                    "file": "python/-py- data structures.md"
+                  },
+                  "icon": "lucide-list",
+                  "title": "Outline"
+                }
+              },
+              {
+                "id": "0ce0ee046c931987",
+                "type": "leaf",
+                "state": {
+                  "type": "file-properties",
+                  "state": {
+                    "file": "biochemistry/-biochem-.md"
+                  },
+                  "icon": "lucide-info",
+                  "title": "File properties"
+                }
+              },
+              {
+                "id": "cb8b2b991bc1d8e2",
+                "type": "leaf",
+                "state": {
+                  "type": "git-view",
+                  "state": {},
+                  "icon": "lucide-ghost",
+                  "title": "git-view"
+                }
+              }
+            ],
+            "currentTab": 4
+          }
+        ],
+        "direction": "horizontal",
+        "width": 488.1875,
+        "collapsed": true
+      },
+      "left-ribbon": {
+        "hiddenItems": {
+          "switcher:Open quick switcher": false,
+          "graph:Open graph view": false,
+          "canvas:Create new canvas": false,
+          "templates:Insert template": false,
+          "command-palette:Open command palette": false,
+          "bases:Create new base": false,
+          "omnisearch:Omnisearch": false,
+          "obsidian-excalidraw-plugin:New drawing": false,
+          "pdf-plus:PDF++: Toggle auto-copy": false,
+          "pdf-plus:PDF++: Toggle auto-focus": false,
+          "pdf-plus:PDF++: Toggle auto-paste": false,
+          "workspaces:Manage workspace layouts": false
+        }
+      },
+      "active": "fc433cd14085fa68",
+      "mtime": "2026-10-18T00:02:17+08:00"
+    }
+  },
+  "active": "blank"
+}

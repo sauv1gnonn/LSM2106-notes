@@ -1,0 +1,68 @@
+{
+  "items": [
+    {
+      "type": "file",
+      "ctime": 1791133740301,
+      "path": "reminders.md"
+    },
+    {
+      "type": "folder",
+      "ctime": 1791135228920,
+      "path": "evolution",
+      "title": "LSM2107 notes"
+    },
+    {
+      "type": "folder",
+      "ctime": 1791135254864,
+      "path": "biochemistry",
+      "title": "LSM2106 notes"
+    },
+    {
+      "type": "folder",
+      "ctime": 1791135291206,
+      "path": "resources/LSM2106",
+      "title": "LSM2106 lecture notes"
+    },
+    {
+      "type": "folder",
+      "ctime": 1791135308562,
+      "path": "resources/LSM2107",
+      "title": "LSM2107 lecture notes"
+    },
+    {
+      "type": "folder",
+      "ctime": 1791135332513,
+      "path": "resources/pharm notes",
+      "title": "pharm notes"
+    },
+    {
+      "type": "group",
+      "ctime": 1791214541482,
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1791214571286,
+          "path": "resources/CS1010S/CS1010S D02 - Misconceptions and Error Guide.pdf"
+        },
+        {
+          "type": "file",
+          "ctime": 1791214586619,
+          "path": "resources/CS1010S/CS1010S L06 - Data Abstraction.pdf"
+        },
+        {
+          "type": "file",
+          "ctime": 1791258203444,
+          "path": "python/-py- data types.md",
+          "title": "check unicode ranking"
+        },
+        {
+          "type": "file",
+          "ctime": 1792388939417,
+          "path": "list methods.md",
+          "title": "python list methods"
+        }
+      ],
+      "title": "CS1010S midterms"
+    }
+  ]
+}
