@@ -1,4 +1,4 @@
-# LSM2106 Notes (Obsidian Vault)
+# LSM2106 Notes
 
 > **Important:** Do **not** read these notes directly on GitHub—the cropped lecture diagrams, images, and internal links will not display properly here. Follow the steps below to open them in Obsidian on a **Mac or Windows laptop**.
 
